@@ -1,6 +1,6 @@
 # EnneaLoJey (v0.1 / v0.2) — Gersawa Labs
 
-> **Catatan Meta:** *File `README.md` ini disusun dan dirapikan oleh AI berdasarkan hasil pembacaan seluruh isi repositori ini (termasuk kode JS, pola RegEx, koleksi mini-apps HTML, sampai file-file curhat jam 2 pagi).*
+> **Catatan Meta:** *File `README.md` ini disusun dan dirapikan oleh AI (*bukan Karin yang buat) berdasarkan hasil pembacaan seluruh isi repositori ini (termasuk kode JS, pola RegEx, koleksi mini-apps HTML, sampai file-file curhat jam 2 pagi).*
 
 **EnneaLoJey** adalah sistem eksperimental pemetaan logika perilaku, dinamika mental (*mentalese*), dan sosiologi berbasis Enneagram dan FSNT (*Feeling, Sensing, Intuitive, Thinking*). Sistem ini telah difalsifikasi berulang kali dan diterjemahkan menjadi sintaks matematis serta kalkulator berbasis JavaScript.
 
