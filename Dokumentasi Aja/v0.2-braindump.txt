@@ -1,0 +1,15 @@
+Gini sih:
+```txt
+Tolong ya, c bukan countertype, r bukan berarti aneh-aneh. 
+c = Change (kayak orang yang mau mengganti, mirip ngomong "Hey, kamu sesuaikan diri kamu dengan saya. Bantu saya") 
+r = Recognize (kayak menerima gitu dia)
+m = Margin (ini berdasarkan cyA, bukan cyB. cyA jika m8, maka hanya b8/#8 di cyA dan #16/b16 ke atas saja yang bisa digunakan)
+mr = Margin Recognize (sama aja fungsinya untuk membatasi pergerakan b#, mirip orang Phlegmatic, mengikuti suruhan dari luar)
+rm = Recognized Margin (artinya mirip orang yang berharap sesuatu (berekspektasi), biasanya untuk tipe Melancholic)
+mc = Margin Change (mirip orang yang Sanguine, maunya dituntut untuk mengganti aturan yang sudah ada. Permintaan bukan berasal dari dirinya, tapi dari keinginan orang lain)
+cm = Changing Margin (orang yang berusaha merubah keadaan, mirip Choleric. Perintah berasal dari dirinya)
+
+Dan, dari kelima jenis margin itu, margin yang paling berbahaya pastinya adalah MASTER MARGIN, yang "m" sendirian itu. Kalau itu sampai tumbang, ibarat HP karakter kita sekarat. Jadi, sebenarnya bukan #x10/bx10 yang berbahaya (sekalipun batsu), tapi margin master ini.
+
+Di dunia nyata, sekalipun suatu pilihan berisiko merugikan perusahaan, seringkali itu hanya berhenti di mr10. Setelahnya apa? Masih m7. Dia masih bisa 9bxN7 (menanyakan jati dirinya sendiri), atau bisa juga berbenah lagi di 9#xN7.
+```
